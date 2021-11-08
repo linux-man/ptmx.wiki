@@ -1,1 +1,1 @@
-Welcome to the ptmx wiki!
+[Reference](https://github.com/linux-man/ptmx/wiki/Reference)
